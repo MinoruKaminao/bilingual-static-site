@@ -4,6 +4,10 @@
 
 A small Japanese–English site starter. Node.js builds HTML from fragments, and Cloudflare Workers serves the static files. The example includes translated home and about pages plus a custom 404 page.
 
+## 公開デモ / Live demo
+
+[日本語](https://bilingual-static-site.quartzwizard.workers.dev/) · [English](https://bilingual-static-site.quartzwizard.workers.dev/en/)
+
 ## ローカルで試す / Run locally
 
 Node.js 22.12.0 以上と npm が必要です。 / Requires Node.js 22.12.0 or later and npm.
