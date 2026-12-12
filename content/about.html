@@ -1,0 +1,11 @@
+---
+url: /about/
+title: このサンプルについて
+description: HTML断片から静的ページを生成し、Cloudflare Workersで配信する仕組みです。
+---
+<h1>このサンプルについて</h1>
+<p><code>content/</code> のHTML断片を共通レイアウトで包み、<code>dist/</code> に出力します。</p>
+<h2>言語の切り替え</h2>
+<p>日本語は <code>/about/</code>、英語は <code>/en/about/</code> です。ヘッダーの言語リンクで対応するページに移動します。</p>
+<h2>ページの検査</h2>
+<p>生成後に内部リンク、翻訳ペア、404ページを検査します。Cloudflare Workersは生成済みファイルを静的に配信します。</p>

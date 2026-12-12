@@ -1,0 +1,12 @@
+---
+url: /en/about/
+lang: en
+title: About
+description: How HTML fragments become static pages served by Cloudflare Workers.
+---
+<h1>About this sample</h1>
+<p>The build wraps HTML fragments from <code>content/</code> in a shared layout and writes them to <code>dist/</code>.</p>
+<h2>Switching languages</h2>
+<p>The Japanese route is <code>/about/</code> and the English route is <code>/en/about/</code>. The language link in the header takes you to the corresponding page.</p>
+<h2>Checking pages</h2>
+<p>The project checks internal links, translation pairs, and the 404 page after building. Cloudflare Workers serves the generated files as static assets.</p>
